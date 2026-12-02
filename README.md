@@ -1,2 +1,2 @@
 # Lumina-Bank-
-Seu banco digital simples , seguro e completo
+Seu banco digital simples , seguro e completo.
